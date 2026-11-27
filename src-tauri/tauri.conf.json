@@ -1,0 +1,44 @@
+{
+  "productName": "NEPrint Desktop",
+  "version": "1.0.0",
+  "identifier": "com.nearbyprint.app",
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico"
+      }
+    },
+    "externalBin": ["bin/SumatraPDF"]
+  },
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://127.0.0.1:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "NEPrint Desktop",
+        "width": 800,
+        "height": 700,
+        "resizable": true,
+        "minWidth": 400,
+        "minHeight": 500,
+        "theme": "Dark"
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}

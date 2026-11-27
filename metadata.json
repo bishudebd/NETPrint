@@ -1,0 +1,6 @@
+{
+  "name": "NEPrint",
+  "description": "NEPrint — Next-Generation Cloud Printing Platform. PRINT SMART. PRINT ANYWHERE.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

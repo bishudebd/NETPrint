@@ -1,0 +1,17 @@
+{
+  "name": "NEPrint — Cloud Printing Platform",
+  "short_name": "NEPrint",
+  "description": "Next-Generation Cloud Printing Platform. PRINT SMART. PRINT ANYWHERE.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
